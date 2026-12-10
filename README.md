@@ -167,4 +167,4 @@ The table at the bottom is shared by both decks.
 
 ## Licence
 
-This project is coursework. The JUCE framework is covered by its own [licence](https://juce.com/juce-8-licence/).
+This project is coursework for Object Oriented Programming under University of London, for educational purposes only. The JUCE framework is covered by its own [licence](https://juce.com/juce-8-licence/).
