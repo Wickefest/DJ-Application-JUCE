@@ -1,0 +1,48 @@
+/*
+  ==============================================================================
+
+    WaveformDisplay.h
+    Updated: 22/02/2025
+    Author: Alexander Chua
+
+  ==============================================================================
+*/
+
+/* I updated the code below */
+
+#pragma once
+
+#include "../JuceLibraryCode/JuceHeader.h"
+
+//==============================================================================
+/*
+*/
+class WaveformDisplay : public Component,
+    public ChangeListener
+{
+public:
+    WaveformDisplay(AudioFormatManager& formatManagerToUse,
+        AudioThumbnailCache& cacheToUse);
+    ~WaveformDisplay();
+
+    void paint(Graphics&) override;
+    void resized() override;
+
+    void changeListenerCallback(ChangeBroadcaster* source) override;
+
+    void loadURL(URL audioURL);
+
+    /** set the relative position of the playhead*/
+    void setPositionRelative(double pos);
+
+private:
+    AudioThumbnail audioThumb;
+    bool fileLoaded;
+    /* The current playback position */
+    double position;
+    /* The visible waveform and the amount to be seen at once */
+    double visibleStart;
+    double visibleRange;
+
+    JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR(WaveformDisplay)
+};
