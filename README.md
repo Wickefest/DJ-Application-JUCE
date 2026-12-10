@@ -14,15 +14,6 @@
 </p>
 
 <p align="center">
-  <img alt="Windows" src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white">
-  <img alt="macOS" src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
-  <img alt="MP3" src="https://img.shields.io/badge/MP3-supported-3C3D37?style=flat-square">
-  <img alt="WAV" src="https://img.shields.io/badge/WAV-supported-3C3D37?style=flat-square">
-  <img alt="AIFF" src="https://img.shields.io/badge/AIFF-supported-3C3D37?style=flat-square">
-</p>
-
-<p align="center">
   <a href="#overview">Overview</a> &nbsp;·&nbsp;
   <a href="#requirements">Requirements</a> &nbsp;·&nbsp;
   <a href="#build">Build</a> &nbsp;·&nbsp;
@@ -66,7 +57,7 @@ flowchart LR
 
 ## Requirements
 
-| | |
+| Requirement | Detail |
 | --- | --- |
 | Language | C++17 |
 | Framework | [JUCE](https://juce.com/) through Projucer |
@@ -151,7 +142,7 @@ Press **MODE** to switch. Lengths are fixed at 120 BPM. Click a pad to loop from
 
 The table at the bottom is shared by both decks.
 
-| | |
+| Control | What it does |
 | --- | --- |
 | **+** | Add one or more audio files. The row shows the file name and the duration as `hh:mm:ss`. |
 | **Search** | Filters titles as you type. |
